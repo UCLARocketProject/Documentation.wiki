@@ -17,8 +17,8 @@ On our “Yellow Box” we have white as data positive and green as data negativ
 
 #External Links:
 
-[http://www.omega.com/pptst/DRF-LC.html](Website)
+[Website](http://www.omega.com/pptst/DRF-LC.html)
 
-[http://www.omega.com/Manuals/manualpdf/M4137.pdf](Datasheet and Manual)
+[Datasheet and Manual](http://www.omega.com/Manuals/manualpdf/M4137.pdf)
 
 [Sales Sheet](http://www.omega.com/DAS/pdf/DRF-LC.pdf)
