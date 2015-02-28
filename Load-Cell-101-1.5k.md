@@ -1,6 +1,7 @@
 The Load Cell we are using is from Omegadyne (Omega.com). It is a LC101-1.5k. It can measure up to 1.5k lbs and withstand over 4k lbs structurally.
 
 **Specs Taken From Website**
+
     Excitation: 10 Vdc, 15 Vdc max
     Output: 3 mV/V ±0.0075 mV/V
     Linearity: ±0.03% FSO (0.1% 40 K)
