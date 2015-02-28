@@ -10,10 +10,14 @@ This is an NI DAQ. Interface with it using LabVIEW. URP has a lot of older LV pr
 General purpose DAQ. Be careful what voltage you pass into the DAQ but it is very versatile and should be great for almost any application you will run into.
 
 # Attributes
+
 For differential signalling the default input pins are AI0 and AI8 but there are multiple others as well.
 
 
 # External Resources
+
 [Datasheet](http://www.ni.com/pdf/manuals/371931f.pdf)
+
 [NI Page](http://sine.ni.com/nips/cds/view/p/lang/en/nid/203224)
+
 [Specs](http://www.ni.com/pdf/manuals/371932f.pdf)
