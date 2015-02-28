@@ -22,8 +22,6 @@ Load Cells take in excitation voltage and output a (nearly) linear according to 
 
 This LC takes loads vertically. Do not try and twist it because it will not give you correct reading and you could damage it. Do not unscrew the wire attached to the cell. It just sheaths wires that are connected on the inside and cannot be removed.
 
-External Links
-http://www.omega.com/Manuals/manualpdf/M3000.pdf    “Manual”
-http://www.omega.com/Pressure/pdf/LC101.pdf        Sales Sheet/dimensions
-
-Alex Omar 2/4/2015
+**External Links**
+["Manual"]( http://www.omega.com/Manuals/manualpdf/M3000.pdf)
+[Sales Sheet/Dimensions](http://www.omega.com/Pressure/pdf/LC101.pdf)
