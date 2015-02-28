@@ -7,5 +7,3 @@ The valve is a 5/2 Solenoid Operated Valve from Norgren. This is a cryogenic sol
 
 #External Links
 [ http://cdn.norgren.com/pdf/V60%20valves.pdf]( http://cdn.norgren.com/pdf/V60%20valves.pdf)
-
-- Alex Omar 2/8/2015
