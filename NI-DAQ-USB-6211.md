@@ -1,5 +1,6 @@
 This is an NI DAQ. Interface with it using LabVIEW. URP has a lot of older LV programs from over the years. Look at the LabVIEW documentation for more info about the language and interface.
 
+![Our NI DAQ](http://img.directindustry.com/images_di/photo-g/digital-data-acquisition-module-high-speed-multi-function-usb-5074-3164271.jpg)
 # Specs Taken from Datasheet
 
     Max Analog-In Range: +-10VDC
