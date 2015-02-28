@@ -1,5 +1,11 @@
 Welcome to the Documentation wiki!
 
+# Arduino
+
+[Common Arduino Problems and Their Fixes](https://github.com/UCLARocketProject/Documentation/wiki/Common-Arduino-Problems-and-Their-Fixes)
+
+[Intro to Arduino](https://github.com/UCLARocketProject/Documentation/wiki/Intro-to-Arduino)
+
 # Plumbing
 
 [Cryogenic Solenoid Ball Valve](https://github.com/UCLARocketProject/Documentation/wiki/Cryogenic-Solenoid-Ball-Valve)
