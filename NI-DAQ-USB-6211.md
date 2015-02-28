@@ -1,6 +1,7 @@
 This is an NI DAQ. Interface with it using LabVIEW. URP has a lot of older LV programs from over the years. Look at the LabVIEW documentation for more info about the language and interface.
 
 ![Our NI DAQ](http://img.directindustry.com/images_di/photo-g/digital-data-acquisition-module-high-speed-multi-function-usb-5074-3164271.jpg)
+
 # Specs Taken from Datasheet
 
     Max Analog-In Range: +-10VDC
@@ -14,6 +15,7 @@ General purpose DAQ. Be careful what voltage you pass into the DAQ but it is ver
 
 For differential signalling the default input pins are AI0 and AI8 but there are multiple others as well.
 
+![The pinout for our DAQ](http://forums.ni.com/t5/image/serverpage/image-id/18785i70BB52370AC0AD5F?v=mpbl-1)
 
 # External Resources
 
