@@ -38,4 +38,10 @@ Here is another paper that provides a different type of fuel grain composition. 
 
 I am not sure what would be best for our specific task. There are obviously different data and results depending on the type of payload, what altitude we need to reach and what our mission is in general as is exemplified by these different papers for different projects. Where should I go from here?
 
+## More papers
+
+(Parafin Wax Rocketry Mars)[https://github.com/UCLARocketProject/Documentation/blob/master/papers/Paraffin%20Wax%20Rocketry%20Mars.pdf]
+
+[Parafin Wax Rocketry](https://github.com/UCLARocketProject/Documentation/blob/master/papers/Paraffin%20Wax%20Rocketry.pdf)
+
 By Gabriel Plata
