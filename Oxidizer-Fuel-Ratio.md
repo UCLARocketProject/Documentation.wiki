@@ -40,7 +40,7 @@ I am not sure what would be best for our specific task. There are obviously diff
 
 ## More papers
 
-(Parafin Wax Rocketry Mars)[https://github.com/UCLARocketProject/Documentation/blob/master/papers/Paraffin%20Wax%20Rocketry%20Mars.pdf]
+[Parafin Wax Rocketry Mars](https://github.com/UCLARocketProject/Documentation/blob/master/papers/Paraffin%20Wax%20Rocketry%20Mars.pdf)
 
 [Parafin Wax Rocketry](https://github.com/UCLARocketProject/Documentation/blob/master/papers/Paraffin%20Wax%20Rocketry.pdf)
 
