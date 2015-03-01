@@ -24,12 +24,13 @@ sensitive even to ambient temperatures. Additionally, during firing, “chunking
 of paraffin wax can come off the main fuel grain and block the exit, causing a catastrophic failure.
 By making a fuel grain formed from both of these compounds, the aim is to create a fuel grain that has
 sufficient thrust and sufficient stability under thermal and physical stress. However there are two
-distinct ways of making such a mix: homogenously and heterogeneously. A homogenous mix of the two
-would be an evenly distributed mix of both HTPB and paraffin wax; the two would be poured together
-and mixed thoroughly. A heterogeneous mix could be achieved by having an HTPB fuel grain pocked
+distinct ways of making such a mix: homogenously and heterogeneously.
+
+A homogenous mix of the two would be an evenly distributed mix of both HTPB and paraffin wax; the two would be poured together and mixed thoroughly. A heterogeneous mix could be achieved by having an HTPB fuel grain pocked
 with spheres of paraffin wax. During casting, solid granulated paraffin wax is peppered in and mixed.
 One paper (Boronowsky), upon which much of this research is based, made a case for the
 heterogeneous mixture over the homogeneous mixture. Both were experimentally tested.
+
 The heterogeneous mixture was softer than HTPB and was less stable. However it released pockets of
 paraffin wax during combustion that would turn to liquid and release droplets that would be entrained,
 just like the paraffin fuel grain. The homogeneous mixture, on the other hand, behaved largely like a
@@ -38,6 +39,7 @@ heated slowly. Boronowsky concluded that the homogeneous mixture did not benefit
 and that the paraffin instead added to the polymer chains of the HTPB. The data collected by
 Boronowsky corroborated this conclusion. However, this is just one conclusion, and other papers have
 argued that regression is increased in a homogeneous mixture. More research requied!
+
 Production of HTPB fuel grain with pockets of paraffin is largely similar to a pure HTPB fuel grain with
 one additional step. Production requires catalysts and curing agents to polymerize the viscous liquid into a solid fuel grain, and is highly sensitive to any variation. Many iterations should be made and tested.
 The below is the procedure used by Boronowsky for the heterogeneous mixture. Proportions can
