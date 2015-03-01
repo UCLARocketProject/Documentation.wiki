@@ -20,7 +20,7 @@ Welcome to the Documentation wiki!
 
 [Fuel Grain Production and (non)homogeneous fuel grain](https://github.com/UCLARocketProject/Documentation/wiki/Fuel-Grain-Production-and-(non)homogeneous-fuel-grain)
 
-![](https://hybridrocketengine.files.wordpress.com/2014/06/length-diameter-ratio.jpg)
+[Hybrid Engine Efficiency Loss](https://github.com/UCLARocketProject/Documentation/wiki/Hybrid-Engine-Efficiency-Loss)
 
 
 # Plumbing
