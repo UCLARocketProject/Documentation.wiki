@@ -111,3 +111,5 @@ Other options include adding fine particle additives such as powdered aluminum. 
 considered if we are unable to reach a thrust quota.
 
 If crystals form in isocyanate, heat gently for a few minutes then shake. Repeat until crystals are gone 
+
+By Justin Nguyen
