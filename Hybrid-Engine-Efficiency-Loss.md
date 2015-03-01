@@ -106,3 +106,5 @@ flow differential by modifying the cross-sectional area as the flow travels towa
 [https://hybridrocketengine.files.wordpress.com/2014/06/fuel-grain-patterns2.png](https://hybridrocketengine.files.wordpress.com/2014/06/fuel-grain-patterns2.png)
 
 [http://www.hindawi.com/journals/ijae/2012/649753/](http://www.hindawi.com/journals/ijae/2012/649753/)
+
+By Aaron Tiscareno
