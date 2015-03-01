@@ -50,6 +50,8 @@ pressure gases. These hot gases are directed to the nozzle by the fuel port, whi
 gases. Since the fuel port is cut from the solid fuel grain, the cross-sectional area of the fuel port(s)
 changes as the combustion reaction uses up the solid fuel. 
 
+![](https://hybridrocketengine.files.wordpress.com/2014/06/graphic-markup-31.jpg)
+
 ***
 
 ##Important Design Parameters
