@@ -1,5 +1,3 @@
-Welcome to the Documentation wiki!
-
 # Arduino
 
 [Common Arduino Problems and Their Fixes](https://github.com/UCLARocketProject/Documentation/wiki/Common-Arduino-Problems-and-Their-Fixes)
