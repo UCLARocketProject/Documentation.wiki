@@ -63,6 +63,8 @@ output and overall engine performance. The above formula holds only for homogene
 when determining the mass density of the propellant I plan to compare the empirical and theoretical
 values. The difference will indicate the relative amount of impurities or imperfections in the rod.
 
+![](https://hybridrocketengine.files.wordpress.com/2014/06/propellant-density.jpg)
+
 ### Volumetric Loading Fraction
 
 The volumetric loading fraction is an indication of the amount of solid fuel relative to the amount of
@@ -74,6 +76,8 @@ rates) leads to an engine with poor volumetric efficiency. From this we can appr
 importance of optimizing the chemical pairing of the oxidizer and fuel grain in order to maximize the
 regression rate of the fuel.
 
+![](https://hybridrocketengine.files.wordpress.com/2014/06/volume-loading-fraction.jpg)
+
 ### Port Area to Throat Area Ratio
 
 In his online article on propellant grain theory, Richard Nakka cautions that severe core stripping is
@@ -84,6 +88,8 @@ ratio which yields significant core-stripping is avoided in design. Charts of er
 area ratio values are available for a few common fuels. When using propellants for which the erosive burning ratio value has not been established, Nakka recommends a port-to-throat area ratio
 between 2.0 and 3.0 depending on the length/diameter ratio of the fuel grain.
 
+![](https://hybridrocketengine.files.wordpress.com/2014/06/port-area-to-throat-area-ratio.jpg)
+
 ### Grain Length to Grain Diameter Ratio
 
 Nakka also comments on the ratio of grain length-to-grain diameter ratio, stating that as the ratio
@@ -92,6 +98,8 @@ due to a mass flow differential along the length of the fuel port. Nakka suggest
 minimize these effects in a long fuel grain or narrow fuel port is to utilize a tapered or stepped fuel
 port profile along the long axis of the fuel grain. This profile will compensate for the longitudinal mass
 flow differential by modifying the cross-sectional area as the flow travels towards the nozzle.
+
+![](https://hybridrocketengine.files.wordpress.com/2014/06/length-diameter-ratio.jpg)
 
 ## Sources
 
