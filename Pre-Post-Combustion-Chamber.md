@@ -1,7 +1,9 @@
 ## Potential materials:
 
 Ceramic
+
 Aluminium
+
 Steel
 
 ## Purpose
