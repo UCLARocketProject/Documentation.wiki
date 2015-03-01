@@ -22,6 +22,11 @@ Welcome to the Documentation wiki!
 
 [Hybrid Engine Efficiency Loss](https://github.com/UCLARocketProject/Documentation/wiki/Hybrid-Engine-Efficiency-Loss)
 
+[Nozzle Design](https://github.com/UCLARocketProject/Documentation/wiki/Nozzle-Design)
+
+[Oxidizer-Fuel Ratio](Oxidizer Fuel Ratio)
+
+[Pre Post Combustion Chamber](https://github.com/UCLARocketProject/Documentation/wiki/Pre-Post-Combustion-Chamber)
 
 # Plumbing
 
