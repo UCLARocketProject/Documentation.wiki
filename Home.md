@@ -8,6 +8,21 @@ Welcome to the Documentation wiki!
 
 [SD Card Documentation](https://github.com/UCLARocketProject/2014-2015/wiki/SD-Card-Documentation)
 
+# Custom Hybrid
+
+[6061 Fabrication Companies](https://github.com/UCLARocketProject/Documentation/wiki/6061-Fabrication-Companies)
+
+[Aluminum Alloys Research](https://github.com/UCLARocketProject/Documentation/wiki/6061-Aluminum-Alloy-Research)
+
+[Combustion Chambers](https://github.com/UCLARocketProject/Documentation/wiki/Combustion-Chambers)
+
+[Comparison of Homogeneous and Heterogeneous Fuel Grains](https://github.com/UCLARocketProject/Documentation/wiki/Comparison-of-Homogeneous-and-Heterogeneous-Fuel-Grains)
+
+[Fuel Grain Production and (non)homogeneous fuel grain](https://github.com/UCLARocketProject/Documentation/wiki/Fuel-Grain-Production-and-(non)homogeneous-fuel-grain)
+
+![](https://hybridrocketengine.files.wordpress.com/2014/06/length-diameter-ratio.jpg)
+
+
 # Plumbing
 
 [Cryogenic Solenoid Ball Valve](https://github.com/UCLARocketProject/Documentation/wiki/Cryogenic-Solenoid-Ball-Valve)
