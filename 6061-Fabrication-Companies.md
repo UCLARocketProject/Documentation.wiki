@@ -74,24 +74,27 @@ http://www.metalmarkcorp.com/aluminum.aspx Metal Associates
 
 **Website for further details:**
 
-http://www.metalassociates.net/aluminum.html Aluminum Supply Company Inc
-This company seems to take pride in its custom orders, as everything can be fabricated in any
-shape and form using high-precision equipment. Here’s what they have to say for themselves:
-Aluminum Supply Company boasts a highly skilled custom fabrication department. Our crew
-specializes in brake forming, shearing, and layout. We also provide welding, punching, drilling, saw
-cutting, and notching.
-Our familiarity with the fabrication equipment, along with our years of experience, enables us to
-deliver accurate parts with extremely fast turnaround. ASCO is known for offering the best lead times
-and highest quality material in the area.
-ASCO's estimators and CAD designers work to ensure that all orders are properly processed and
-produced. All material is quoted by the job and fabricated to the customer's exact specifications. We
-also offer blueprint take-off assistance, on-site consultations, and CAD design services.
-Contacts
-Aluminum Supply Co.
-14359 Meyers Rd.
-Detroit, MI 48227
-Tel: 800-899-2726
-Tel: 313-491-5040
-Fax: 313-491-6380
-Website for further details:
-http://www.aluminumsupply.com/services_fabrication.php 
+[http://www.metalassociates.net/aluminum.html](http://www.metalassociates.net/aluminum.html) 
+
+## Aluminum Supply Company Inc
+
+This company seems to take pride in its custom orders, as everything can be fabricated in any shape and form using high-precision equipment. Here’s what they have to say for themselves: Aluminum Supply Company boasts a highly skilled custom fabrication department. Our crew specializes in brake forming, shearing, and layout. We also provide welding, punching, drilling, saw cutting, and notching.
+
+Our familiarity with the fabrication equipment, along with our years of experience, enables us to deliver accurate parts with extremely fast turnaround. ASCO is known for offering the best lead times and highest quality material in the area.
+
+ASCO's estimators and CAD designers work to ensure that all orders are properly processed and produced. All material is quoted by the job and fabricated to the customer's exact specifications. We also offer blueprint take off assistance, on-site consultations, and CAD design services.
+
+**Contacts**
+
+    Aluminum Supply Co.
+    14359 Meyers Rd.
+    Detroit, MI 48227
+    Tel: 800-899-2726
+    Tel: 313-491-5040
+    Fax: 313-491-6380
+
+**Website for further details:**
+
+[http://www.aluminumsupply.com/services_fabrication.php](http://www.aluminumsupply.com/services_fabrication.php)
+
+- Aaron Tiscareno 
