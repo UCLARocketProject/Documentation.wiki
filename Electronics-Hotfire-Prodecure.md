@@ -1,68 +1,112 @@
-# Electronics Hotfire Procedure for 2014-2015
+## Electronics Checklist
 
-## Electronics Setup
+* 2 bundles of Ethernet (Cad-5) cables.
+All cables in bundle should be labeled and checked off Alex as test-ready.
 
-*Procedure Name*	COTS Hybrid Hot Fire 03/21/2015 – Electronics Setup
+* 2 flash drives (in Electronics toolbox)
 
-*Summary*	Preliminary set up for electronics. From arrival on site to preliminary load cell testing.
+* MicroUSB-USB cable
 
-Created By	Alex Omar	3/11/2015
+* Notebook
 
-**Materials**
+* Pen
 
-Test Computer and charger	1
+* 2 multimeters (in Electronics toolbox)
 
-Extension Cord	1
+* spare wiring bundles (in Electronics toolbox)
 
-Cad-5 Cables (Ethernet bundle)	2
+* Test Computer (Alex Omar’s laptop)
 
-Load Cell	1
+* Test Computer charger
 
-Launch Box	1
+* Load Cell
 
-Relay Box	1
+* Launch Box (Yellow Box)
 
-Multimeter	1
+* Relay Box (Black Box). Insure the USB cord is attached to the DAQ and is inside the box.
 
-Flash Drives	2
+## PC, Relay Box, Launch Box, Power
 
-Notebook	1
+Time: 5 minutes
 
-Electronics Hardbox	1
+* Find a power outlet and attach the test-computer to it via extension cord.
 
-Electronics Toolbox	1
+* Connect Relay Box to the test-computer via USB.
 
-**Directions**
+* The Relay Box and test-computer will be located near the bunker.
 
-1	Move Electronics Hardbox and Toolbox to bunker. 
+* Connect the Launch Box and the Relay Box via ethernet (Cad-5) cables. We need ports 3 and 4 connected on each box.
+If the cables are not labeled the use a multimeter to test for connectivity.
 
-2	Find a power outlet and connect it to the test computer via extension cord.
-
-3	Place flash drives and notebook by Test computer.
-
-4	Connect the Relay Box to the test computer via USB.
-
-5	Connect the Yellow Box to the Black Box using the Ethernet (Cat-5) cables. For LC data we need ports 3 and 4 to be connected.  
-
-6	Completely unravel Cad-5 cables.
-
-7	Connect LC to the port on the Launch Box labeled “Load Cell”. Screw the cap on until it is firmly help in place.
-
-8	Turn on the Launch box. 
-
-9	Insure the Green LEDs on the side of the Launch Box labeled “12V” and “24V” are bright green. 
-
-10	Open loadCellControl.vi on the Test Computer and start the program.
-
-11	Have someone apply a force to the load cell and insure you are reading spikes in the data. 
-
-12	Remove all force from the LC and change the Volt-Lbs Zero field on the LabVIEW program until you read 0lbs.
-
-13	Notify Propulsion that you are ready for Load Cell mounting.
+* The Launch Box will be placed near the engine and fueling systems. Propulsion will specifically place it.
+Completely unravel cables.
 
 
+## Preliminary Testing
 
+Time: 10 minutes
 
+* Connect the load cell (LC) to the port on the Launch Box labeled Load Cell.
 
+* Completely unravel the LC cable. Place LC as close to test-computer.
 
+* Turn on Launch Box.
 
+* Open and start loadCellControl.vi and apply a force to the load cell to see if it is responding.
+
+* Have someone step on it, squeeze it with their hand. Just apply a series of forces.
+* If you do not read these force pulses immediately insure all Cad-5 cables are connected between Relay and Launch Box, LC is connected to Launch Box Load Cell port. Insure Launch Box is powered on.
+
+* Remove all force from the LC and set the Volt-Lbs Zero until you are reading 0lbs
+
+* There will be noise in the system preventing you from reaching exactly 0lbs
+
+* Notify Propulsion you are ready for LC mounting and wait.
+
+## Load Cell Calibration
+
+Time: 20 minutes
+
+* At this point Propulsion should have mounted LC to test stand.
+
+* Ensure the LC is reading 0lbs. If not, rezero the cell.
+
+* Suspend a known, calibrated mass from the LC and adjust the Volt-Lbs Coefficient until you read the expected weight.
+
+* Noise will prevent you from reaching the exact weight.
+
+* Write the calibration values down. There will be a notebook onsite near the computer.
+
+* Remove mass. Insure that the LC is reading 0lbs. If not, check all connections, and calibrate.
+
+* If LC reads 0, it is calibrated. Terminate Program.
+
+* Inform Propulsion they may start mounting the motor.
+
+## Prepare for Data Recording and Test Fire
+
+Time: 2 minutes
+
+* Propulsion will notify you that they are ready to begin fueling.
+
+* Turn on LabVIEW program.
+
+* Insure we are reading the expected weight (nonzero because the motor should be mounted)
+
+* Notify Propulsion that they may begin fueling.
+
+## Finish Test and Secure Data
+
+Time: 2 minutes
+
+Wait for Propulsion to confirm the test is complete.
+
+Terminate the LabVIEW program.
+
+Open the file location and copy the file to both flash drives.
+
+There will be two flash drives onsite connected to the computer.
+
+Copy the file to Alex Omar’s phone.
+
+Disconnect computer. Unplug power extension cords.
