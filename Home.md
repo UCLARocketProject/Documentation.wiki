@@ -26,6 +26,10 @@
 
 [Pre Post Combustion Chamber](https://github.com/UCLARocketProject/Documentation/wiki/Pre-Post-Combustion-Chamber)
 
+# Hotfire Procedure
+
+[2014-2015 Electronics Procedure](https://github.com/UCLARocketProject/Documentation/wiki/Electronics-Hotfire-Prodecure)
+
 # Plumbing
 
 [Cryogenic Solenoid Ball Valve](https://github.com/UCLARocketProject/Documentation/wiki/Cryogenic-Solenoid-Ball-Valve)
