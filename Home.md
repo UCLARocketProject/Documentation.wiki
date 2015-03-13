@@ -30,6 +30,10 @@
 
 [2014-2015 Electronics Procedure](https://github.com/UCLARocketProject/Documentation/wiki/Electronics-Hotfire-Prodecure)
 
+# Tutorials
+
+[How To draft a Procedure](https://github.com/UCLARocketProject/Documentation/wiki/Tutorial---How-to-Draft-a-Procedure)
+
 # Plumbing
 
 [Cryogenic Solenoid Ball Valve](https://github.com/UCLARocketProject/Documentation/wiki/Cryogenic-Solenoid-Ball-Valve)
