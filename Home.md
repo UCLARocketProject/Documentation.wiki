@@ -32,6 +32,8 @@
 
 # Issues Encountered and Modifications
 
+[Igniters](https://github.com/UCLARocketProject/Documentation/wiki/Igniters)
+
 [Launch Box](https://github.com/UCLARocketProject/Documentation/wiki/Launch-Box-Issues)
 
 # Tutorials
