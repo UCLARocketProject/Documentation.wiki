@@ -1,4 +1,4 @@
-# Past Issues Encountered
+# Issues Encountered
 
 ### There is no power running to the 12V pins on the box
 
@@ -17,3 +17,14 @@
 **Solution:** Probe across your batteries to test for voltage. You should read something between 25.5V and 22V. Anything lower than 23.5V means your batteries are dying. Just charge them.
 
 **Date Encountered:** Constantly
+
+# Modifications
+
+### Removed the red ignition LED
+
+**Reason:** We needed a way to synchronize the camera for hotfire with the ignition sequence from the launch box.
+
+**Modification:** We desoldered the LED from the board and replaced it with a new one connected to longer wires.
+
+**Date:** 3/21/15
+
