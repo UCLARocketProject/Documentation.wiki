@@ -30,6 +30,10 @@
 
 [2014-2015 Electronics Procedure](https://github.com/UCLARocketProject/Documentation/wiki/Electronics-Hotfire-Prodecure)
 
+# Issues Encountered
+
+[Launch Box Issues](https://github.com/UCLARocketProject/Documentation/wiki/Launch-Box-Issues)
+
 # Tutorials
 
 [How To draft a Procedure](https://github.com/UCLARocketProject/Documentation/wiki/Tutorial---How-to-Draft-a-Procedure)
