@@ -6,7 +6,7 @@ PCB: Printed Circuit Board.  Looks like this: ![Yellow Box PCB Overview](https:/
 
 ## Intro
 
-The Control Box is used to actuate(1) the solenoids and control fueling, read Load Cell (LC), Pressure Transducer (PT), and thermocouple (TC) data, and to generally frustrate the Propulsion team. This guide will cover basics of electricity, how to use a multimeter, and how to not die to electricity.
+The Control Box is used to actuate(1) the solenoids and control fueling, read Load Cell (LC), Pressure Transducer (PT), and thermocouple (TC) data, and to generally frustrate the Propulsion team. This guide will cover basics of electricity, how to use a multimeter, and how to not die to electricity. You need to use the electricity to make the box work so here is a little tutorial.
 
 ## Electricity and How it Works
 
