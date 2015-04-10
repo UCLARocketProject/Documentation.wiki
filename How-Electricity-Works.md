@@ -8,7 +8,7 @@ PCB: Printed Circuit Board.  Looks like this: ![Yellow Box PCB Overview](https:/
 
 ## Intro
 
-The Control Box is used to actuate^1 the solenoids and control fueling, read Load Cell (LC), Pressure Transducer (PT), and thermocouple (TC) data, and to generally frustrate the Propulsion team. This guide will cover basics of electricity, how to use a multimeter, and how to not die to electricity.
+The Control Box is used to actuate(1) the solenoids and control fueling, read Load Cell (LC), Pressure Transducer (PT), and thermocouple (TC) data, and to generally frustrate the Propulsion team. This guide will cover basics of electricity, how to use a multimeter, and how to not die to electricity.
 
 ## Electricity and How it Works
 
@@ -16,7 +16,7 @@ The Control Box is used to actuate^1 the solenoids and control fueling, read Loa
 
 Think of electricity as a bunch of marbles in a tube. When we power a circuit with a battery (In physics we call this Electromotive Force or EMF) we are pushing these marbles through the tube. If you don't have a complete circuit then you will not be able to push any marbles through and you won't have current flowing.
 
-Current is measured in Amperes or Amps. It is a measurement of how many electrons are moving per second. It is like the "flow rate"^2 of the marbles. When we measure batteries we talk about how much electricity the battery can supply. Your phone is probably around 4000mAh and 3.7V. That means it can run
+Current is measured in Amperes or Amps. It is a measurement of how many electrons are moving per second. It is like the "flow rate"(2) of the marbles. When we measure batteries we talk about how much electricity the battery can supply. Your phone is probably around 4000mAh and 3.7V. That means it can run
 
 Voltage is the measurement of "Electrical Potential". If that makes no sense that's okay no one does. Remember in Chemistry when electrons in a higher orbital has more "potential"? They could fall to a lower energy state and why doing so they would release energy. Think of gravitational potential energy. If I drop a rock it is releasing energy^3. The electrons moving through a circuit have potential as well. Think of this as the pressure of water in a pipe. If I have very high pressure and I am trying to spin a watermill I can do it, but when I do I will lose some of that pressure because it is being impeded by the watermill. Electrons do this too but instead of watermills they power lightbulbs, cell phones, electric chairs, etc.
 
@@ -39,6 +39,7 @@ If someone is getting shocked by AC current (Which comes from the wall and power
 * To check if there is power flowing you can use the Voltage Mode. The circuit must be powered for there to be electricity flowing. Measure across the Ground (labeled GND on our board) and whatever you want to measure. If you want to measure SV3 then you put one metal probe on the SV3 wire and the other on the GND wire. All of the Grounds on the box are connected so it does not matter which one you use. It also does not matter which probe goes where. If you do it backwards it will measure negative voltage but whatever same shit. If your solenoid is not actuated you will read 0V across the circuit. You might read like 4mV but whatever that's irrelevant. Once you actuate it you should read 12V or something. Maybe 24V.
 
 ***
+
 1) I don't know why they use the word actuate. I didn't make it up I just go with it.
 
 2) I don't really understand fluids so if my analogies don't make sense that's why.
