@@ -2,8 +2,6 @@
 
 ### Terms
 
-I am going to refer to the yellow box as the Control Box and the black box as the Launch Box.
-
 PCB: Printed Circuit Board.  Looks like this: ![Yellow Box PCB Overview](https://github.com/UCLARocketProject/Documentation/blob/master/pictures/box1.jpg)
 
 ## Intro
