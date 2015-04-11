@@ -1,6 +1,6 @@
 # Wiki Tutorial
 
-* [How to use this wiki](https://github.com/UCLARocketProject/Documentation/wiki/How-to-use-this-wiki)
+* [How to use this wiki](https://github.com/UCLARocketProject/Documentation/wiki/Tutorial:-How-to-use-this-wiki)
 * [How to create a wiki page](https://github.com/UCLARocketProject/Documentation/wiki/Tutorial:-How-to-create-a-new-wiki-page)
 
 # Electronics
@@ -28,6 +28,14 @@
 * [Oxidizer-Fuel Ratio](Oxidizer Fuel Ratio)
 * [Pre Post Combustion Chamber](https://github.com/UCLARocketProject/Documentation/wiki/Pre-Post-Combustion-Chamber)
 * [Cryogenic Solenoid Ball Valve](https://github.com/UCLARocketProject/Documentation/wiki/Cryogenic-Solenoid-Ball-Valve)
+
+# Structures
+
+* (stuff goes here)
+
+# Recovery
+
+* (stuff goes here)
 
 # Hotfire Procedure
 
