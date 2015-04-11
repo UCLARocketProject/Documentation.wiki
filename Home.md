@@ -1,6 +1,7 @@
 # Wiki Tutorial
 
 * How to use this wiki (to be added)
+* How to create an article (to be added)
 
 # Electronics
 
