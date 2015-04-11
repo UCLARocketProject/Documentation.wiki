@@ -38,3 +38,5 @@
 # Tutorials
 
 * [How To draft a Procedure](https://github.com/UCLARocketProject/Documentation/wiki/Tutorial---How-to-Draft-a-Procedure)
+* [How to use this wiki](https://github.com/UCLARocketProject/Documentation/wiki/How-to-use-this-wiki)
+* [How to create a wiki page](https://github.com/UCLARocketProject/Documentation/wiki/Tutorial:-How-to-create-a-new-wiki-page)
