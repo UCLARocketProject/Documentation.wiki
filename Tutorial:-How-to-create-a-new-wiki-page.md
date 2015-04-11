@@ -11,9 +11,10 @@ Do not post articles that:
 > In the Wikipedia glossary, an orphan is defined as "an article with no links from other pages in the main article namespace". These pages can still be found by searching Wikipedia, but it is preferable that they can also be reachable by links from related pages; it is therefore helpful to add links from other suitable pages with similar and/or related information." - [Wikipedia:Orphan] (http://en.wikipedia.org/wiki/Wikipedia:Orphan)
 
 #### Make sure to give a unique name to the page.
-Reader must be able to distinguish one wiki page from the other, especially when they have similar topics. When the wiki page is created and saved for the first time, the title cannot be changed to new one. (CORRECT ME HERE IF I'M WRONG). Therefore it is important that one gives a unique name to the page when the page is created.
+Reader must be able to distinguish one wiki page from the other, especially when they have similar topics. When the title needs to be updated to a new one, URL to the page updates, breaking all the old inline URL links that were nested in other pages. Therefore it is important that one gives a unique name to the page when the page is first created, and never need to change it.
 
-    eg. "March 2015 Hot fire test procedure" vs. "April 2015 Hot fire test procedure"
+    eg. "March 2015 Hot fire test procedure" and "April 2015 Hot fire test procedure" 
+These files could not have been distinguished without specifying the month the test was conducted.
 
 
 ## Try writing a GOOD Wiki Page
@@ -33,5 +34,5 @@ In addition, one can add tags to make easy for readers to have an idea of what t
 Link to relevant articles will allow the reader to navigate to other available pages on web or on this wiki.
 
 
-## List of related articles
+## Related articles
 [Tutorial: How to Use This Wiki] (https://github.com/UCLARocketProject/Documentation/wiki/How-to-use-this-wiki)
