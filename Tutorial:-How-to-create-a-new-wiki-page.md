@@ -1,0 +1,25 @@
+This is a set guidelines to develop a wiki that is easy to navigate and consistent.
+
+## Things to be careful about
+#### These wiki are available to the public.
+Do not post articles that:
+* violate copy rights,
+* violates privacy of the members of UCLA Rocket Project, or
+* are competition sensitive.
+
+#### Don't create an orphan article.
+> In the Wikipedia glossary, an orphan is defined as "an article with no links from other pages in the main article namespace". These pages can still be found by searching Wikipedia, but it is preferable that they can also be reachable by links from related pages; it is therefore helpful to add links from other suitable pages with similar and/or related information." - [Wikipedia:Orphan] (http://en.wikipedia.org/wiki/Wikipedia:Orphan)
+
+#### Make sure to give a unique name to the page
+Reader must be able to distinguish one wiki page from the other, especially when they have similar topics. When the wiki page is created and saved for the first time, the title cannot be changed to new one. (CORRECT ME HERE IF I'M WRONG). Therefore it is important that one gives a unique name to the page when the page is created.
+
+    eg. "March 2015 Hot fire test procedure" vs. "April 2015 Hot fire test procedure"
+
+
+## Good articles should have
+#### List of relevant articles at the end
+Link to relevant articles will allow the reader to navigate to other available pages on web or on this wiki.
+
+
+## List of related articles
+[Tutorial: How to Use This Wiki] (https://github.com/UCLARocketProject/Documentation/wiki/How-to-use-this-wiki)
