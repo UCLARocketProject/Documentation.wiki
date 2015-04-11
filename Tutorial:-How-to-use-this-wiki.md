@@ -29,3 +29,6 @@ The structure of wiki's should be organized in the following convention.
     * Competition on site procedures
 * 2015-2016
   * (next year stuff goes here)
+
+## List of related articles
+* [Tutorial: How to create a new wiki page] (https://github.com/UCLARocketProject/Documentation/wiki/Tutorial:-How-to-create-a-new-wiki-page)
