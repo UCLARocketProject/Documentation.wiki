@@ -1,10 +1,13 @@
 2014-2015
-  Structures
-    Body tube layup
-    Nose cone mold layup
-    Nose cone layup
-  Propulsion
-    M1575 assembly
+
+* Structures
+
+* Body tube layup
+
+* Nose cone mold layup
+* Nose cone layup
+* Propulsion
+* M1575 assembly
     Ignitor
     Grain casting
   Electronics
