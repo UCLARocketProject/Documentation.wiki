@@ -12,6 +12,7 @@
 * [Load Cell](https://github.com/UCLARocketProject/Documentation/wiki/Load-Cell-101-1.5k)
 * [Signal Amplifier](https://github.com/UCLARocketProject/Documentation/wiki/Omega-DRF-LC-Signal-Amplifier)
 * [Vibration Testing](https://github.com/UCLARocketProject/Documentation/wiki/Vibration-Testing)
+* [How Electricity Works](https://github.com/UCLARocketProject/Documentation/wiki/How-Electricity-Works)
 
 # COTS Hybrid
 
