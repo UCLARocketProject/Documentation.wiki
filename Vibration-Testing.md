@@ -1,6 +1,6 @@
 # Vibration and it's Effects on Rocket Systems
 
-### What is "Vibration"?
+### What is Vibration?
 
 Vibe is the effect from the shaking of the rocket during flight. There is going to be a lot of vibe on your entire structure, the electronics, and the recovery systems. Vibe might not seem like an issue but it can completely ruin a rocket launch. Your soldering can come loose, wiring can pop out of their terminals, and SD cards/other memory storage devices can come loose.
 
