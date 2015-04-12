@@ -45,7 +45,7 @@ A picture of our fuses on the box.
 
 If you want to work all of the SVs and the LC then all you need to connect is ports 3 and 4. There is a list of devices connected to each channel printed onto the PCB. **Insert photo here**
 
-There are multiple Cat5 and Cat6 cable bundles lying around. We use Cat6 when we connect channel 4 because that contains the Load Cell signal and we was to use nice cables for that. We use Cat5 for channel 3 because we are only carrying SV signals over that and those do not carry data. I will touch on the difference **between Cat5 and Cat6 cables in a different page.**
+There are multiple Cat5 and Cat6 cable bundles lying around. We use Cat6 when we connect channel 4 because that contains the Load Cell signal and we was to use nice cables for that. We use Cat5 for channel 3 because we are only carrying SV signals over that and those do not carry data. I will touch on the difference between Cat5 and Cat6 cables [in a different page.](https://github.com/UCLARocketProject/Documentation/wiki/Cat5,-Cat6,-and-Ethernet-Cables)
 
 ### Making Sure SVs and Ignition Work
 
