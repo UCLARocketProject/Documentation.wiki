@@ -1,5 +1,3 @@
-## Preface
-
 ## Intro
 
 The Control Box is used to actuate(1) the solenoids and control fueling, read Load Cell (LC), Pressure Transducer (PT), and thermocouple (TC) data, and to generally frustrate the Propulsion team. This guide will cover basics of electricity, how to use a multimeter, and how to not die to electricity. You need to use the electricity to make the box work so here is a little tutorial.
@@ -10,7 +8,7 @@ The Control Box is used to actuate(1) the solenoids and control fueling, read Lo
 
 Think of electricity as a bunch of marbles in a tube. When we power a circuit with a battery (In physics we call this Electromotive Force or EMF) we are pushing these marbles through the tube. If you don't have a complete circuit then you will not be able to push any marbles through and you won't have current flowing.
 
-Current is measured in Amperes or Amps. It is a measurement of how many electrons are moving per second. It is like the "flow rate"(2) of the marbles. When we measure batteries we talk about how much electricity the battery can supply. Your phone is probably around 4000mAh and 3.7V. That means it can run
+Current is measured in Amperes or Amps. It is a measurement of how many electrons are moving per second. It is like the "flow rate"(2) of the marbles. When we measure batteries we talk about how much electricity the battery can supply. Your phone is probably around 4000mAh and 3.7V. That means it can put out 4000mA of electricity that is 3.7V for an hour. Or 2000mA at 3.7V for 2 hours, etc.
 
 Voltage is the measurement of "Electrical Potential". If that makes no sense that's okay no one does. Remember in Chemistry when electrons in a higher orbital has more "potential"? They could fall to a lower energy state and why doing so they would release energy. Think of gravitational potential energy. If I drop a rock it is releasing energy^3. The electrons moving through a circuit have potential as well. Think of this as the pressure of water in a pipe. If I have very high pressure and I am trying to spin a watermill I can do it, but when I do I will lose some of that pressure because it is being impeded by the watermill. Electrons do this too but instead of watermills they power lightbulbs, cell phones, electric chairs, etc.
 
