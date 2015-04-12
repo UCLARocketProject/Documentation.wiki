@@ -1,5 +1,3 @@
-This page still needs work
-
 # Vibration and it's Effects on Rocket Systems
 
 ### What is "Vibration"?
@@ -7,6 +5,10 @@ This page still needs work
 Vibe is the effect from the shaking of the rocket during flight. There is going to be a lot of vibe on your entire structure, the electronics, and the recovery systems. Vibe might not seem like an issue but it can completely ruin a rocket launch. Your soldering can come loose, wiring can pop out of their terminals, and SD cards/other memory storage devices can come loose.
 
 Vibration of a rocket is "random vibration" and can be characterized by calculating by using the minimum and maximum expected vibrations. It can be described mathematically by the Acceleration Spectral Density.
+
+## Vibe Testing for UCLA Rocket Project
+
+As much math as there is here, as long as we have a ballpark estimate of the frequency and magnitude of vibrations expected from the launch we can use that data with a seismic table and the rest of the mathematical models are handled with SolidWorks.
 
 # Basics of Vibration Testing
 
@@ -26,7 +28,7 @@ Another recommended way is to make a CAD model is SolidWorks and run structural 
 
 ### Frequency and Magnitude of Vibration
 
-* Sources: [FEMCI Book - NASA Goddard Research Center](http://femci.gsfc.nasa.gov/random/randomequations.html)
+* Links: [FEMCI Book - NASA Goddard Research Center](http://femci.gsfc.nasa.gov/random/randomequations.html)
 
 ### Acoustic Vibration Effects
 
