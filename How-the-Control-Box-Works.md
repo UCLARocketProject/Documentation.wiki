@@ -24,6 +24,8 @@ Pressure Transducer (PT): A pressure sensor. A fancy, digital barometer. We have
 
 Relay: Those orange things on the box are "relays". They act like a switch; when activated they allow a large amount of current though. That's useful so you don't have a lot of current moving around your circuit at all times in random places. These ones are used to allow a large current to actuate our SVs. They are line a transistor, but work at higher currents.
 
+![](https://github.com/UCLARocketProject/Documentation/blob/master/pictures/box4.jpg)
+
 Thermocouple (TC): This is a temperature measuring device. Basically a fancy digital thermometer. We have the ability to work with thermocouples using the Control Box but we haven't even tried (as of 2014-2015).
 
 # Operating the Yellow Box
@@ -34,7 +36,10 @@ It's fairly complicated to power the box now that we don't have the right connec
 
 Once you flip the switch a small red LED next to the switch should light up. If it isn't lighting up then turn the power off and look at your battery wiring again. If this LED doesn't turn on then you aren't connecting the batteries correctly.
 
-After the box is turned on the two bright green LEDs on the side of the box labeled 12V and 24V should both light up. If they do not, you have a problem. Most likely your fuse has blown. *I need to insert a picture of the fuses.* Check for continuity across the fuse. If it's broken then replace it. A broken fuse will have infinite resistance across it, a working fuse will have very low, finite resistance. If you power it on and it blows again, something has gone wrong. Look at your wiring for a short and look at the devices plugged into the box (2). 
+After the box is turned on the two bright green LEDs on the side of the box labeled 12V and 24V should both light up. If they do not, you have a problem. Most likely your fuse has blown. Check for continuity across the fuse. If it's broken then replace it. A broken fuse will have infinite resistance across it, a working fuse will have very low, finite resistance. If you power it on and it blows again, something has gone wrong. Look at your wiring for a short and look at the devices plugged into the box (2). 
+
+![Fuses](https://github.com/UCLARocketProject/Documentation/blob/master/pictures/fuses.jpg)
+A picture of our fuses on the box.
 
 ### Connecting the Control and Launch Boxes
 
