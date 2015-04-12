@@ -11,6 +11,7 @@
 * [DAQ (from the Yellow Box)](https://github.com/UCLARocketProject/Documentation/wiki/NI-DAQ-USB-6211)
 * [Load Cell](https://github.com/UCLARocketProject/Documentation/wiki/Load-Cell-101-1.5k)
 * [Signal Amplifier](https://github.com/UCLARocketProject/Documentation/wiki/Omega-DRF-LC-Signal-Amplifier)
+* [Vibration Testing](https://github.com/UCLARocketProject/Documentation/wiki/Vibration-Testing)
 
 # COTS Hybrid
 
