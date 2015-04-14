@@ -35,6 +35,7 @@
 
 # Structures
 
+* [SOP: Band saw](https://github.com/UCLARocketProject/Documentation/wiki/Safety:-how-to-tighten-band-saw)
 * (stuff goes here)
 
 # Recovery
