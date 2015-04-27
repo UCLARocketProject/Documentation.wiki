@@ -15,6 +15,7 @@
 * [Vibration Testing](https://github.com/UCLARocketProject/Documentation/wiki/Vibration-Testing)
 * [How Electricity Works](https://github.com/UCLARocketProject/Documentation/wiki/How-Electricity-Works)
 * [How the Control Box Works](https://github.com/UCLARocketProject/Documentation/wiki/How-the-Control-Box-Works)
+* [Labview Tutorial] (http://tinyurl.com/EnableLabviewVideos)
 
 # COTS Hybrid
 
