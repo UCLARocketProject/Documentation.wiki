@@ -19,17 +19,3 @@ Using a Seismic table is one of the easier and most effective ways to do vibrati
 ### SolidWorks Simulations
 
 Another recommended way is to make a CAD model is SolidWorks and run structural analysis on it. Elfin has the ability to do this but as far as I know it is just a small module written for SolidWorks. Building one specifically for our rocket is probably a good idea. They have to withstand an orbital launch with very specific, delicate components whereas our hardware is not going through as much stress.
-
-# Vibration Specification and Calculations
-
-### Terms
-
-* Acceleration Spectral Density: A measurement of random vibration. Used to characterize the "random" vibration effects.
-
-### Frequency and Magnitude of Vibration
-
-* Links: [FEMCI Book - NASA Goddard Research Center](http://femci.gsfc.nasa.gov/random/randomequations.html)
-
-### Acoustic Vibration Effects
-
-Acoustic vibration is the vibration from the surrounding air. It mostly effects the structures of the rocket itself. During a massive orbital launch this is a necessary issue to be dealt with very carefully but for our rockets you can ignore it. It is not an issue for our rocket.
