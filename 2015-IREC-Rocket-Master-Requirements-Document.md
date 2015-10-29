@@ -1,1 +1,0 @@
-![](https://www.dropbox.com/s/0uwdrzhgjeqtnyh/URP_MRD_ver3%20Print.jpg?dl=0)
