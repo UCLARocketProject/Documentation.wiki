@@ -5,6 +5,7 @@
 
 # Systems
 * [2015 IREC Rocket Master Requirement Document](https://github.com/UCLARocketProject/Documentation/wiki/2015-IREC-Rocket-Master-Requirement-Document)
+* [Hot Fire Documentation](https://github.com/UCLARocketProject/Documentation/wiki/Hot-Fire-Documentation)
 
 # Electronics
 
