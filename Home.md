@@ -23,7 +23,7 @@
 
 # COTS Hybrid
 
-* (to be added)
+* [Mission Rules/Decision Points](https://github.com/UCLARocketProject/Documentation/wiki/COTS-Hybrid-Mission-Rules)
 
 # Custom Hybrid
 
