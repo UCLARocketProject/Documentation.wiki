@@ -21,7 +21,11 @@
 * [How the Control Box Works](https://github.com/UCLARocketProject/Documentation/wiki/How-the-Control-Box-Works)
 * [Labview Tutorial] (http://tinyurl.com/EnableLabviewVideos)
 
-# COTS Hybrid
+# Propulsion
+
+* [Teflon Tape FAQ's](https://github.com/UCLARocketProject/Documentation/wiki/Teflon-Tape-FAQs)
+
+## COTS Hybrid
 
 * [Mission Rules/Troubleshooting](https://github.com/UCLARocketProject/Documentation/wiki/COTS-Hybrid-Mission-Rules)
 
