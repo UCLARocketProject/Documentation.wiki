@@ -1,3 +1,16 @@
+## In Case of Plumbing Problems During Nitrous Flow
+* **Problem:** A solenoid valve is leaking from the screw at the bottom, or it is allowing flow through even though it is closed.
+
+    **Solution:** Close hand valve on nitrous source and dump motor.  (If ignition safety fault exists, ensure the ignition leads are disconnected from the motor before approaching.)  Using the 5/16” hex key, tighten the screw at the base of the offending SV by one eighth (1/8th) of a turn.  With the hand valve on the nitrous source closed, ensure the SV is not too tight by cycling it while listening/feeling for the click of the valve opening and closing.  If you are unsure of whether the click was loud enough, then the valve is probably over-tight.  Loosen slightly and then try again until the click improves.  The screw should be tightened until it just barely prevents the SV from opening properly, and then loosened slightly.  In other words, the screw should be as tight as possible while still allowing the SV to be opened and closed.
+
+* **Problem:** One of the AN or NPT plumbing joints is visibly leaking, or has quickly become extremely frosty (indicating a minor leak).
+
+    **Solution:** Close hand valve on nitrous source and dump motor.  (If ignition safety fault exists, ensure the ignition leads are disconnected from the motor before approaching.)  Disconnect offending joint, and reapply Teflon tape (one of the following choices, in order of preference: 1-2 layers of yellow, 1-2 layers of pink, 3-4 layers of white).  Ensure Teflon is wrapped in the correct direction (such that screwing the joint together tends to make the tape end lie flat, rather than bunch up).  Reconnect the joint, wrench tightening slightly past hand tight for AN joints, or ¼ to ½ turn past hand tight for NPT joints.
+
+* **Problem:** One of the rotation joints on a metal hose is visibly leaking.
+
+    **Workaround:** If the leak is major (a robust stream of nitrous) and on the long, insulated metal hose, there is nothing to be done.  If the leak is major and on the short metal hose, consider swapping out the spare hose (close hand valve on nitrous source and dump motor, and ensure Teflon is applied to any NPT joints as stated in the previous solution).  If the leak is minor (more of a sputter than a full stream), close hand valve on nitrous source and dump motor.  Then apply a few layers of electrical tape to the leaky area.  This may not stop the leak entirely, but it should speed up the fill time and waste less nitrous than if the tape weren’t used.
+
 ## In Case of Yellow Box Problems
 * **Problem:** Ignition/Ignition safety circuits are misbehaving.
 
@@ -22,19 +35,6 @@
     If all scenarios pass, the box is safe to use.  HOWEVER: NO ONE MAY BE IN THE VICINITY OF THE MOTOR WHILE THE IGNITION LEADS ARE CONNECTED TO THE MOTOR AND THE MASTER SAFETY IS TRUE.  To perform pressure/leak testing, disconnect the ignition leads, then remove the master safety and begin the checks.
 
     If the voltage measured during the last check is significantly below 12V (~11.8 or lower), the batteries are dead and should not be relied upon for ignition.  If the voltage for this check is above 13V, there may be a fault somewhere in the circuit, and it should be reviewed by the electronics lead before use.
-
-## In Case of Plumbing Problems During Nitrous Flow
-* **Problem:** A solenoid valve is leaking from the screw at the bottom, or it is allowing flow through even though it is closed.
-
-    **Solution:** Close hand valve on nitrous source and dump motor.  (If ignition safety fault exists, ensure the ignition leads are disconnected from the motor before approaching.)  Using the 5/16” hex key, tighten the screw at the base of the offending SV by one eighth (1/8th) of a turn.  With the hand valve on the nitrous source closed, ensure the SV is not too tight by cycling it while listening/feeling for the click of the valve opening and closing.  If you are unsure of whether the click was loud enough, then the valve is probably over-tight.  Loosen slightly and then try again until the click improves.  The screw should be tightened until it just barely prevents the SV from opening properly, and then loosened slightly.  In other words, the screw should be as tight as possible while still allowing the SV to be opened and closed.
-
-* **Problem:** One of the AN or NPT plumbing joints is visibly leaking, or has quickly become extremely frosty (indicating a minor leak).
-
-    **Solution:** Close hand valve on nitrous source and dump motor.  (If ignition safety fault exists, ensure the ignition leads are disconnected from the motor before approaching.)  Disconnect offending joint, and reapply Teflon tape (one of the following choices, in order of preference: 1-2 layers of yellow, 1-2 layers of pink, 3-4 layers of white).  Ensure Teflon is wrapped in the correct direction (such that screwing the joint together tends to make the tape end lie flat, rather than bunch up).  Reconnect the joint, wrench tightening slightly past hand tight for AN joints, or ¼ to ½ turn past hand tight for NPT joints.
-
-* **Problem:** One of the rotation joints on a metal hose is visibly leaking.
-
-    **Workaround:** If the leak is major (a robust stream of nitrous) and on the long, insulated metal hose, there is nothing to be done.  If the leak is major and on the short metal hose, consider swapping out the spare hose (close hand valve on nitrous source and dump motor, and ensure Teflon is applied to any NPT joints as stated in the previous solution).  If the leak is minor (more of a sputter than a full stream), close hand valve on nitrous source and dump motor.  Then apply a few layers of electrical tape to the leaky area.  This may not stop the leak entirely, but it should speed up the fill time and waste less nitrous than if the tape weren’t used.
 
 ## Rules for Deciding Whether to Fire – No PT’s In Use
 Filling generally takes between 3 and 8 minutes, but can range anywhere from 2 to almost 15 minutes.  In general, the colder the day, the faster the fill.  
