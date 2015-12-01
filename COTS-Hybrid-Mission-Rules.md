@@ -23,7 +23,7 @@
 
     If the voltage measured during the last check is significantly below 12V (~11.8 or lower), the batteries are dead and should not be relied upon for ignition.  If the voltage for this check is above 13V, there may be a fault somewhere in the circuit, and it should be reviewed by the electronics lead before use.
 
-## In case of plumbing problems during nitrous flow
+## In Case of Plumbing Problems During Nitrous Flow
 * **Problem:** A solenoid valve is leaking from the screw at the bottom, or it is allowing flow through even though it is closed.
 
     **Solution:** Close hand valve on nitrous source and dump motor.  (If ignition safety fault exists, ensure the ignition leads are disconnected from the motor before approaching.)  Using the 5/16” hex key, tighten the screw at the base of the offending SV by one eighth (1/8th) of a turn.  With the hand valve on the nitrous source closed, ensure the SV is not too tight by cycling it while listening/feeling for the click of the valve opening and closing.  If you are unsure of whether the click was loud enough, then the valve is probably over-tight.  Loosen slightly and then try again until the click improves.  The screw should be tightened until it just barely prevents the SV from opening properly, and then loosened slightly.  In other words, the screw should be as tight as possible while still allowing the SV to be opened and closed.
