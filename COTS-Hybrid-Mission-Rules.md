@@ -54,3 +54,5 @@ Monitor the pressure at the tank during the fill.  If 12 minutes have elapsed an
 * Safety set to true = safety removed
 * PT = Pressure Transducer
 * SV = Solenoid Valve
+* Solution = A permanent/proper fix for a problem
+* Workaround = Not an ideal fix, but it will do until a solution can be found
