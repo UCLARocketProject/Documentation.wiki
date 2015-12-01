@@ -29,7 +29,7 @@
 
 * [Mission Rules/Troubleshooting](https://github.com/UCLARocketProject/Documentation/wiki/COTS-Hybrid-Mission-Rules)
 
-# Custom Hybrid
+## Custom Hybrid
 
 * [6061 Fabrication Companies](https://github.com/UCLARocketProject/Documentation/wiki/6061-Fabrication-Companies)
 * [Aluminum Alloys Research](https://github.com/UCLARocketProject/Documentation/wiki/6061-Aluminum-Alloy-Research)
