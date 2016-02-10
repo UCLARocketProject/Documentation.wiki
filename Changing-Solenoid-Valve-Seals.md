@@ -1,0 +1,25 @@
+# Changing Solenoid Valve Seals
+
+Ordinarily, a solenoid valve can be adjusted so that it opens and closes readily, but does not leak when it is closed. If the valve refuses to be adjusted to this point, it may be necessary to replace the internal O-rings. This page details the procedure for Marotta MV66G solenoid valves, but the procedure is similar for other models.
+
+## What you will need:
+* Tools
+     * 3/4" Wrench (or Adjustable Wrench)
+     * Small Flat-Head Screwdriver
+     * A Long, Narrow Rod (A 3/16" or similar hex key works well)
+* Parts
+     * Marotta MV66G Solenoid Valve
+     * O-Rings: Viton Fluoroelastomer, or another nitrous-compatible material
+          * Dash 007: 3
+          * Dash 012: 1
+          * Dash 029: 2 (Optional - These O-Rings may not wear out as quickly.)
+
+## Procedure
+1. Use the wrench to remove the plug at the bottom of the valve. Inside is a small spring. Set both the plug and the spring aside.
+2. Unscrew the four small screws at the top of the cylinder. Remove the manual release assembly and the spring-plate assembly and set them aside.
+3. Slide the rod (a hex key or similar) down the center of the valve from top to bottom, gently pushing out a small two-piece assembly into your hand.
+4. Slide the two pieces apart. Using the small screwdriver, carefully remove the O-rings and replace them. The smallest O-rings are "Dash 007" size, and the larger one is "Dash 012".
+5. Put the two pieces from the previous step back together, and slide them back up into the valve. Replace the spring and plug on the bottom, tightening with the wrench.
+6. (Optional, only if O-ring on manual release assembly shows significant wear.) Unscrew the four small screws at the bottom of the cylinder. Remove the cylinder cover to reveal a large O-ring. Replace this with a Dash 029 O-ring. Remove and replace the O-ring on the manual release assembly as well (also a Dash 029 O-ring). Replace the cylinder cover and screw in the four small screws at its bottom.
+7. Replace the spring-plate and manual release assemblies. Screw in the four small screws at the top of the cylinder.
+8. Test the solenoid valve, keeping in mind that it may have to be adjusted in order for it to both seal and open smoothly. If the valve still cannot be adjusted to do this, consider disassembling and applying a small amount of grease (type of grease TBD) to the O-rings and moving surfaces.
