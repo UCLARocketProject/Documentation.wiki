@@ -29,7 +29,7 @@
 <tr><td>Ignition true only<br>(Both safeties false)</td><td>0-2 mV</td><td>0-50 mV</td></tr>
 <tr><td>Master safety and Ignition true<br>(Ign safety false)</td><td>0-2 mV</td><td>0-50 mV</td></tr>
 <tr><td>Ign safety and Ignition true<br>(Master safety false)</td><td>0-2 mV</td><td>0-50 mV</td></tr>
-<tr><td>Master and Ign safeties, and Ignition true</td><td>12 V*<br>*(Kevin: Check it’s not 24V)</td><td>11.8-13 V</td></tr>
+<tr><td>Master and Ign safeties, and Ignition true</td><td>12 V</td><td>11.8-13 V</td></tr>
 </table>
 
     If all scenarios pass, the box is safe to use.  HOWEVER: NO ONE MAY BE IN THE VICINITY OF THE MOTOR WHILE THE IGNITION LEADS ARE CONNECTED TO THE MOTOR AND THE MASTER SAFETY IS TRUE.  To perform pressure/leak testing, disconnect the ignition leads, then remove the master safety and begin the checks.
