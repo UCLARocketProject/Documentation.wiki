@@ -5,4 +5,5 @@
 
 [FINISHED Launch Operations - Fill and Fire - Rev D_Winter16.docx](https://github.com/UCLARocketProject/Documentation/files/141411/FINISHED.Launch.Operations.-.Fill.and.Fire.-.Rev.D_Winter16.docx)
 
-[General Assenbly - Plumbing Setup - Rev C](https://github.com/UCLARocketProject/Documentation/files/42270/FINISHED.General.Assembly.-.Plumbing.Setup.-.Rev.C.docx)
+[FINISHED General Assembly - Plumbing Setup - Rev E_Winter16.docx](https://github.com/UCLARocketProject/Documentation/files/141417/FINISHED.General.Assembly.-.Plumbing.Setup.-.Rev.E_Winter16.docx)
+
