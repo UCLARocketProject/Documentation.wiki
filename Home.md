@@ -26,6 +26,7 @@
 * [Teflon Tape FAQ's](https://github.com/UCLARocketProject/Documentation/wiki/Teflon-Tape-FAQs)
 * [The Two Styles of Pipe Thread](https://github.com/UCLARocketProject/Documentation/wiki/Pipe-Threads:-AN-and-NPT)
 * [Changing Solenoid Valve Seals](https://github.com/UCLARocketProject/Documentation/wiki/Changing-Solenoid-Valve-Seals)
+* [Making E-Matches/Igniters](https://github.com/UCLARocketProject/Documentation/wiki/E-Match-Procedure)
 
 ## COTS Hybrid
 
