@@ -16,7 +16,7 @@ Ordinarily, a solenoid valve can be adjusted so that it opens and closes readily
 
 <p align="center"><img width="550px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/SV-seals/00-parts.jpg"></p>
 
-## Procedure
+## Procedure:
 1. Use the wrench to remove the plug at the bottom of the valve. Inside is a small spring. Set both the plug and the spring aside.<br>
 <p align="center"><img width="300px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/SV-seals/01-plug.jpg">
 <img width="300px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/SV-seals/02-plug_out.jpg"></p><br>
