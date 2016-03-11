@@ -20,7 +20,7 @@ Ordinarily, a solenoid valve can be adjusted so that it opens and closes readily
 1. Use the wrench to remove the plug at the bottom of the valve. Inside is a small spring. Set both the plug and the spring aside.<br>
 <p align="center"><img width="300px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/SV-seals/01-plug.jpg">
 <img width="300px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/SV-seals/02-plug_out.jpg"></p><br>
-2. Unscrew the four small screws at the top of the cylinder. Remove the manual release assembly and the spring-plate assembly and set them aside.<br>
+2. Unscrew the four small screws at the top of the cylinder. (If they are wound with wire which prevents this, use a pair of pliers to carefully untwist the wire. Alternatively, the wire can simply be cut and discarded.) Remove the manual release assembly and the spring-plate assembly and set them aside.<br>
 <p align="center"><img width="300px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/SV-seals/03-screws.jpg">
 <img width="300px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/SV-seals/04-top_off.jpg"></p><br>
 3. Slide the rod (a hex key or similar) down the center of the valve from top to bottom, gently pushing out a small two-piece assembly into your hand.<br>
