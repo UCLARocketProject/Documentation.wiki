@@ -24,5 +24,8 @@ Whenever someone learns how to make these igniters for the first time, they must
 <p align="center"><img width="300px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/Nichrome-Igniters/00-soldered.jpg"></p><br>
 3. Cut a 1" length of rocket candy fuse-cord. Wrap the nichrome wire snugly around it, so that the soldered ends are touching the fuse-cord. Make sure these two ends don't touch each other, or the nichrome won't heat up enough to ignite the fuse-cord.<br>
 <p align="center"><img width="250px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/Nichrome-Igniters/01-wound.jpg"></p><br>
-4. Leaving only the very tip of the fuse-cord exposed, wrap the whole bundle in electrical tape. Again, be careful not to allow the two ends of the 22-gauge wire to touch.<br>
+4. Leaving only the very tip of the fuse-cord exposed, wrap the whole bundle tightly in electrical tape. Again, be careful not to allow the two ends of the 22-gauge wire to touch.<br>
 <p align="center"><img width="300px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/Nichrome-Igniters/02-finished.jpg"></p><br>
+
+## Testing:
+When testing the e-matches, they should ignite in under half a second. If they take longer, the nichrome may not have been wrapped snugly enough around the fuse-cord. If they appear to ignite and build pressure for a moment before breaching the electrical tape (i.e., if they "pop" rather than burn) that indicates that there may have been too much electrical tape used.
