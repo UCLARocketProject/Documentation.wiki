@@ -17,5 +17,5 @@ Ensure the tape is wrapped in a direction such that it won't bunch up when the j
 
 ![The proper way in which to wrap teflon tape.](http://411plumb.com/wp-content/uploads/2010/08/Plumbers-Tape-Teflon-Wrapping-Pipe.jpg)
 
-For white tape, use 3-4 layers.  For yellow or pink, 1-2 layers will do.
+For white tape, use 3-4 layers.  For yellow or pink, 1-2 layers will do.  
 If possible, always use yellow tape.
