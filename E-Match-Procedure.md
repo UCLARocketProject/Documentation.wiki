@@ -28,4 +28,4 @@ Whenever someone learns how to make these igniters for the first time, they must
 <p align="center"><img width="300px" src="https://github.com/UCLARocketProject/Documentation/blob/master/pictures/Nichrome-Igniters/02-finished.jpg"></p><br>
 
 ## Testing:
-When testing the e-matches, they should ignite in under half a second. If they take longer, the nichrome may not have been wrapped snugly enough around the fuse-cord. If they appear to ignite and build pressure for a moment before breaching the electrical tape (i.e., if they "pop" rather than burn) that indicates that there may have been too much electrical tape used.
+When testing the e-matches, they should ignite in under half a second. If they take longer, the nichrome may not have been wrapped snugly enough around the fuse-cord. If they appear to ignite and build pressure for a moment before breaching the electrical tape (i.e., if they "pop" rather than burn) that indicates that too much electrical tape may have been used.
