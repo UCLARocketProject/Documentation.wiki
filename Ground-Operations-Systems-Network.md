@@ -30,6 +30,18 @@ More on security later.
 
 Even though we will probably never have anyone try to hack our system, network security is important because we are dealing with rockets. The GSN is built to be as secure as possible for the sake of safety, learning, and professionalism. We need to be able to verify if the node truly belongs to our swarm or if it is someone pretending to be a node in an attempt to do harm. 
 
+# Distributed Network Topology and Data Redundancy
+
+The network topology of a distributed system refers to how all the devices in the system connect to each other. The GSN uses a "Top Down" approach. The Master is our "root" and all nodes in the swarm are branches that connect directly to it. Nodes cannot communicate with other nodes. The benefit of this is that if a node fails it will not propagate failures into other nodes. The downside is that the root is a single point of failure.
+
+## Root Failure, Health Monitoring, and Handovers
+
+With a top down topology we have our Master as our single point of failure. The Master is physically located in the C&C but for the sake of redundancy there is a secondary computer in the C&C that can take over in case of a Master failure. The secondary computer acts as a sink node and the Master will frequently and periodically send a "heartbeat" to the secondary to signify that it is still operating. If the backup does not receive a heartbeat for more than a few periods it will assume that there has been a Root Failure and it will take over as Master. This handover should be transparent to the nodes in the system; they should not see a difference between the Master and the Backup Master.
+
+### Redundant Data Storage
+
+The Master has on board storage that it uses to save all data that is routed through it but there is also a sink in the swarm that data is stored in. In case of a catastrophic root failure the data will still be stored in the storage sink.
+
 # GSN Technologies and Networking Layers
 
 The GSN multiple different technologies. The Master is a web server build using Node.js (2) with Express, Angular.js, and MongoDB. The display modules are written in HTML, WebGL/OpenCL, and Javascript. The nodes are build with embedded C, Python, and can be any language that supports HTTP requests (all of them!). You don't need to learn every technology, but you can if you want to! Others on the team will probably specialize in certain aspects of software and work together to expand the GSN.
