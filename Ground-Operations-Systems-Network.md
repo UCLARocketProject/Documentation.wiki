@@ -32,7 +32,7 @@ Even though we will probably never have anyone try to hack our system, network s
 
 # GSN Technologies and Networking Layers
 
-The GSN stack 
+The GSN multiple different technologies. The Master is a web server build using Node.js (2) with Express, Angular.js, and MongoDB. The display modules are written in HTML, WebGL/OpenCL, and Javascript. The nodes are build with embedded C, Python, and can be any language that supports HTTP requests (all of them!). You don't need to learn every technology, but you can if you want to! Others on the team will probably specialize in certain aspects of software and work together to expand the GSN.
 
 ## Network Layers
 
@@ -59,3 +59,5 @@ Layers 1 and 2 are very closely related. A single node usually, if not always, r
 ***
 
 1 - Most of our launch sites are too remote for reliable access to the internet. All GSN networking is done with hardware that we bring to the launch site.
+
+2 - Node.js has no significance to the term "node" in our system. It's a coincidence.
