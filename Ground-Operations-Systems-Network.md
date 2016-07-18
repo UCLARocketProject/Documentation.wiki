@@ -46,6 +46,20 @@ The Master has on board storage that it uses to save all data that is routed thr
 
 The GSN multiple different technologies. The Master is a web server build using Node.js (2) with Express, Angular.js, and MongoDB. The display modules are written in HTML, WebGL/OpenCL, and Javascript. The nodes are build with embedded C, Python, and can be any language that supports HTTP requests (all of them!). You don't need to learn every technology, but you can if you want to! Others on the team will probably specialize in certain aspects of software and work together to expand the GSN.
 
+## Technologies in Use
+
+Note that this list may be incomplete.
+
+* Node.js, MongoDB, Express - Used as the server backbone for the Master
+
+* Angular.js, JavaScript, WebGL - Used in the display code and front end.
+
+* HTML, CSS, etc. - Front end code and web displays.
+
+* C - Used to program the embedded systems and microcontrollers. Predominantly in Layer 2.
+
+* Python - Used to program Layer 2 nodes. A microcontroller usually only runs C, but a Raspberry Pi can run anything, including Python.
+
 ## Network Layers
 
 ### Layer 4
