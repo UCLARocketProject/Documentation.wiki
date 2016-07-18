@@ -20,7 +20,14 @@ With an [asynchronous](http://stackoverflow.com/questions/16336367/what-is-the-d
 
 Another benefit of the asynch model is scalability. With the asynch. model additional nodes can be added easily. If they send requests to the Master (assuming they are formatted correctly!) the Master will know how to respond. As our Ground Operations expands the GSN should be able to handle additional nodes without a problem.
 
+## Network Security and Encryption
 
-***
+The data we transmit over the network isn't secret and does not need to be encrypted. We do need to be able to verify if a packet was sent from a node that belongs to our swarm to prevent someone from spoofing a node and attempting to cause havoc. Additionally, some nodes are "Secure Nodes" and have additional protection to prevent accidents. Secure Nodes are generally nodes that have control over launch systems, fueling, venting. The ignition node is a Secure Sink Node and requires additional authentication with the Master during communication to prevent accidents.
+
+More on security later.
+
+### Disclaimer
+
+Even though we will probably never have anyone try to hack our system, network security is important because we are dealing with rockets. The GSN is built to be as secure as possible for the sake of safety, learning, and professionalism. We need to be able to verify if the node truly belongs to our swarm or if it is someone pretending to be a node in an attempt to do harm. 
 
 1 - Most of our launch sites are too remote for reliable access to the internet. All GSN networking is done with hardware that we bring to the launch site.
