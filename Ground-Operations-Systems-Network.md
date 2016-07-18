@@ -18,6 +18,7 @@ In synchronous computing, commands are executed one at a time. A function cannot
 
 With an [asynchronous](http://stackoverflow.com/questions/16336367/what-is-the-difference-between-synchronous-and-asynchronous-programming-in-node) model the Master does not wait for specific information to be requested or received. The Master will respond to any request as it comes in, one after the other. Incoming requests are queued up and the Master will handle them one after the other. The advantages of this asynchronous model is that if a node fails the Master will not spend time waiting for it to respond. From the Master's point of view it is one less request to handle.
 
+Another benefit of the asynch model is scalability. With the asynch. model additional nodes can be added easily. If they send requests to the Master (assuming they are formatted correctly!) the Master will know how to respond. As our Ground Operations expands the GSN should be able to handle additional nodes without a problem.
 
 
 ***
