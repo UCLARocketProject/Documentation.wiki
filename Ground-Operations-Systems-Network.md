@@ -30,4 +30,32 @@ More on security later.
 
 Even though we will probably never have anyone try to hack our system, network security is important because we are dealing with rockets. The GSN is built to be as secure as possible for the sake of safety, learning, and professionalism. We need to be able to verify if the node truly belongs to our swarm or if it is someone pretending to be a node in an attempt to do harm. 
 
+# GSN Technologies and Networking Layers
+
+The GSN stack 
+
+## Network Layers
+
+### Layer 4
+
+Layer 4 is the highest layer in the GSN stack and is comprised solely of the Master node. Layer 4 communicates with swarm nodes through Layer 3 via HTTP requests with JSON formatting. Data is received by the Master as POST requests and asked for by sink nodes as GET requests.
+
+### Layer 3
+
+Layer 3 is the networking layer. Networking hardware goes here. This should be expanded as we design the networking layer in more depth.
+
+### Layer 2
+
+Layer 2 is where the swarm nodes live. Any embedded hardware falls into the Layer. Layer 2 sources communicates closely with Layer 1 to access data being received from any sensors. A Raspberry Pi with an ADC would be considered a Layer 2 device. The pressure transducer that the node is reading is considered Layer 1. The embedded hardware governing ignition control is a Layer 2 device, while the explosive charges would be the Layer 1.
+
+With software nodes the distinction between Layers 1 and 2 is slightly nuanced. In a display sink node the code that requests data from the Master would be considered Layer 2, while the actual display code would be Layer 1. Note that while, from a GSN perspective, Layer 2 is higher than Layer 1 in the hierarchy, the Layer 2 software might be networking drivers and GSN protocols in Java, while the Layer 1 software is in JavaScript. If you are not a software developer this isn't important, but from a development perspective this seems backwards.
+
+### Layer 1
+
+Layer 1 is lowest level of the system. It lies beneath each node in the swarm and refers to the beginning, or end, of the data flow in our system. A load cell "generates" data, thus it is Layer 1. A display module "consumes" data, thus it is Layer 1.
+
+Layers 1 and 2 are very closely related. A single node usually, if not always, refers to both the Layer 2 and Layer 1 components.
+
+***
+
 1 - Most of our launch sites are too remote for reliable access to the internet. All GSN networking is done with hardware that we bring to the launch site.
