@@ -20,6 +20,22 @@ With an [asynchronous](http://stackoverflow.com/questions/16336367/what-is-the-d
 
 Another benefit of the asynch model is scalability. With the asynch. model additional nodes can be added easily. If they send requests to the Master (assuming they are formatted correctly!) the Master will know how to respond. As our Ground Operations expands the GSN should be able to handle additional nodes without a problem.
 
+## Data Transmission Protocols
+
+The data sent to and from the network is JSON, formatted below:
+
+    {
+      "id": node_id,
+      "data": data,
+      "timestamp": ts,
+      "verification": verification
+    }
+
+node_id is a unique identifier for a particular node. data can be any type. Timestamp is a time stamp associated with the data. Verification is a key that is added to insure the authenticity of the node.
+
+To calculate verification the timestamp and data are appended to the node_id and then XOR'ed with a secret key. The resulting bytes are hashed and sent as the verification. The receiver will take the node_id, data, and timestamp and compute the XOR and hash again. If it matches the verification then this JSON object is valid and came from a trusted node. Otherwise this packet is either corrupt or malicious.
+
+
 ## Network Security and Encryption
 
 The data we transmit over the network isn't secret and does not need to be encrypted. We do need to be able to verify if a packet was sent from a node that belongs to our swarm to prevent someone from spoofing a node and attempting to cause havoc. Additionally, some nodes are "Secure Nodes" and have additional protection to prevent accidents. Secure Nodes are generally nodes that have control over launch systems, fueling, venting. The ignition node is a Secure Sink Node and requires additional authentication with the Master during communication to prevent accidents.
