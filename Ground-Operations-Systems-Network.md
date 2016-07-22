@@ -35,6 +35,7 @@ node_id is a unique identifier for a particular node. data can be any type. Time
 
 To calculate verification the timestamp and data are appended to the node_id and then XOR'ed with a secret key. The resulting bytes are hashed and sent as the verification. The receiver will take the node_id, data, and timestamp and compute the XOR and hash again. If it matches the verification then this JSON object is valid and came from a trusted node. Otherwise this packet is either corrupt or malicious.
 
+Verification is not always critical. Is verification is set to 0 then the check is skipped. Some devices might be too small or low-level to easily compute a hash. Launch-critical systems should always come with verification checks.
 
 ## Network Security and Encryption
 
