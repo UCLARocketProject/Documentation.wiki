@@ -22,7 +22,9 @@ Another benefit of the asynch model is scalability. With the asynch. model addit
 
 ## Data Transmission Protocols
 
-The data sent to and from the network is JSON, formatted below:
+Data is transmitted using POST and GET requests with the information formatted as JSON. Sources send POST requests to the Master and receive nothing in return. Sinks send GET requests to the Master and receive JSON in return.
+
+### POST Request Format
 
     {
       "id": node_id,
@@ -31,9 +33,25 @@ The data sent to and from the network is JSON, formatted below:
       "verification": verification
     }
 
-node_id is a unique identifier for a particular node. data can be any type. Timestamp is a time stamp associated with the data. Verification is a key that is added to insure the authenticity of the node.
+node_id is a unique identifier for a particular node. data can be any type. Verification is a key that is added to insure the authenticity of the node.
 
-To calculate verification the timestamp and data are appended to the node_id and then XOR'ed with a secret key. The resulting bytes are hashed and sent as the verification. The receiver will take the node_id, data, and timestamp and compute the XOR and hash again. If it matches the verification then this JSON object is valid and came from a trusted node. Otherwise this packet is either corrupt or malicious.
+### GET Request format
+
+    {
+      "id": node_id,
+      "field": field,
+      "verification": verification
+    }
+
+### GET Response format
+
+    {
+      "id": node_id, //Usually the Master
+      "data": data,
+      "verification": verification
+    }
+
+To calculate verification the data is appended to the node_id and then XOR'ed with a secret key. The resulting bytes are hashed and sent as the verification. The receiver will take the node_id and data and compute the XOR and hash again. If it matches the verification then this JSON object is valid and came from a trusted node. Otherwise this packet is either corrupt or malicious.
 
 Verification is not always critical. Is verification is set to 0 then the check is skipped. Some devices might be too small or low-level to easily compute a hash. Launch-critical systems should always come with verification checks.
 
