@@ -47,6 +47,7 @@ node_id is a unique identifier for a particular node. data can be any type. Veri
 
     {
       "id": node_id, //Usually the Master
+      "field": field,
       "data": data,
       "verification": verification
     }
