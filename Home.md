@@ -21,10 +21,6 @@
 * [How the Control Box Works](https://github.com/UCLARocketProject/Documentation/wiki/How-the-Control-Box-Works)
 * [Labview Tutorial] (http://tinyurl.com/EnableLabviewVideos)
 
-# Ground Operations
-
-* [Ground Operations Systems Network](https://github.com/UCLARocketProject/Documentation/wiki/Ground-Operations-Systems-Network)
-
 # Propulsion
 
 * [Teflon Tape FAQ's](https://github.com/UCLARocketProject/Documentation/wiki/Teflon-Tape-FAQs)
